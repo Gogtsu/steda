@@ -153,19 +153,19 @@ function App() {
                         <div className="gallery-item">
                             <img src={`${import.meta.env.BASE_URL}gallery1.jpg`} alt="Coafură Blond" />
                             <div className="gallery-overlay">
-                                <span>Coafor</span>
+                                <span>Facebook</span>
                             </div>
                         </div>
                         <div className="gallery-item">
                             <img src={`${import.meta.env.BASE_URL}gallery2.jpg`} alt="Manichiură" />
                             <div className="gallery-overlay">
-                                <span>Manichiură</span>
+                                <span>Facebook</span>
                             </div>
                         </div>
                         <div className="gallery-item">
                             <img src={`${import.meta.env.BASE_URL}gallery3.jpg`} alt="Interior Salon" />
                             <div className="gallery-overlay">
-                                <span>Ambianță</span>
+                                <span>Instagram</span>
                             </div>
                         </div>
                     </div>
