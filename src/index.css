@@ -1,0 +1,68 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* Brand Palette */
+    --color-primary: #FDF2F8;
+    /* Soft Blush */
+    --color-primary-dark: #FCE7F3;
+    --color-secondary: #F5E6D3;
+    /* Nude/Beige */
+    --color-accent: #E5B8B7;
+    /* Rose Gold/Deep Peach */
+
+    /* Neutrals */
+    --color-white: #FFFFFF;
+    --color-cream: #FAF9F6;
+    --color-text: #2C2C2C;
+    /* Charcoal */
+    --color-text-muted: #5A5A5A;
+
+    /* Fonts */
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Spacing */
+    --spacing-container: 1280px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-cream);
+    color: var(--color-text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    margin: 0;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+button {
+    font-family: var(--font-body);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    max-width: var(--spacing-container);
+    margin: 0 auto;
+    padding: 0 2rem;
+}
